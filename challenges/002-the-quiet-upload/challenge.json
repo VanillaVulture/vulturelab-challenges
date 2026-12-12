@@ -1,0 +1,30 @@
+{
+  "id": "002",
+  "title": "The Quiet Upload",
+  "version": "1.0.0",
+  "level": 2,
+  "estimated_minutes": [
+    30,
+    50
+  ],
+  "focus": [
+    "Network forensics",
+    "Timeline reconstruction"
+  ],
+  "archive_name": "VultureLab_002_The_Quiet_Upload.zip",
+  "archive_root": "VultureLab_002",
+  "evidence": [
+    {
+      "path": "evidence/dhcp_leases.csv",
+      "sha256": "82fc89c6abd99900fa6ce12f8b1d2e728f91904e4102014c500db8f4b56f174b"
+    },
+    {
+      "path": "evidence/gateway_events.csv",
+      "sha256": "afeccfd267f5cc690c2dc67162ce002d8b26b99dc1617bc755a6db9543b67479"
+    },
+    {
+      "path": "evidence/late_shift.pcap",
+      "sha256": "2a6b729190688e834599aad6ab57a327cd0b931a9756c79e3566dec49408379e"
+    }
+  ]
+}

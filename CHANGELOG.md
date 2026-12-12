@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0 - 2026-12-11
+
+- Added Challenge 002: The Quiet Upload, with a synthetic packet capture, gateway
+  events, and DHCP lease history.
+- Added a timeline reconstruction objective and an optional recovered-file hash check.
+- Kept Challenge 001 evidence and its downloadable pack unchanged.
+
 ## 0.1.0 - 2026-12-11
 
 - Published Challenge 001: The Broken Handoff.

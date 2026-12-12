@@ -1,0 +1,41 @@
+VULTURELAB / CASE VL-002
+THE QUIET UPLOAD
+
+REPORT
+"The closing handoff was supposed to remain on the service-desk network. An external
+collection service appeared in our late-shift traffic. Did a device actually send
+the handoff, or are we looking at routine activity or a blocked attempt?"
+
+EVIDENCE
+1. evidence/late_shift.pcap
+   Ethernet/IPv4 capture from the client side of the lab gateway. It covers a short
+   late-shift window and includes outgoing attempts before gateway filtering as
+   well as replies that reached the clients. Application data is available where
+   present; there are no missing decryption keys or passwords to obtain.
+
+2. evidence/gateway_events.csv
+   Simplified gateway events with a connection's source and destination addresses,
+   ports, protocol, and policy result. ALLOW records a permitted connection attempt;
+   DENY records a blocked one. These records alone do not describe application completion.
+   event_id values identify individual exported events.
+
+3. evidence/dhcp_leases.csv
+   Lease history for the relevant client subnet. Each record is valid from
+   lease_start_utc (inclusive) to lease_end_utc (exclusive). It is a history of
+   assignments, not a single current snapshot. Records include a hostname and MAC
+   address observed by the lease collector.
+
+TIME AND NETWORK CONTEXT
+- The internal client subnet is 10.24.8.0/24.
+- Packet timestamps are stored as absolute times. Your analyzer may display them
+  in its configured local timezone. Use UTC in your findings.
+- Gateway times include an explicit -06:00 UTC offset.
+- Lease timestamps end in Z and are UTC. No clock drift adjustment is needed.
+- The gateway is 10.24.8.1. It is also the lab's DNS resolver.
+- External addresses and names are documentation/test identifiers in this fictional case.
+- A network identity or hostname alone does not establish a human operator or intent.
+
+SCOPE
+All evidence needed to solve this case is supplied. There is no website to visit,
+account to log into, or target to contact. Outer ZIP/file modification times are
+packaging details and are not evidence of the incident timeline.

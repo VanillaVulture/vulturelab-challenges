@@ -20,6 +20,13 @@ fine; none of the case objectives requires one specific program.
 Python is optional for learners. It is required only if you want to run the repository
 integrity checks or build the downloadable packs yourself.
 
+## Case 002: network evidence
+
+Use [Wireshark](https://www.wireshark.org/download.html) to read the supplied packet
+capture as a file. No live capture is needed. An existing installation is sufficient.
+The other evidence is plain CSV and can be read in a text editor or spreadsheet.
+For analysis help, see the [official Wireshark User's Guide](https://www.wireshark.org/docs/wsug_html_chunked/).
+
 ## Hints and findings
 
 `HINTS.md` contains expandable hints. Read the least specific one first and return to

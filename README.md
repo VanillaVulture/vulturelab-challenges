@@ -15,8 +15,9 @@ target is needed to attempt this case.
 | Case | Level | Focus | Expected time | Start |
 | --- | --- | --- | --- | --- |
 | 001 - The Broken Handoff | 1 | File forensics and event-log analysis | 20-40 minutes | [Brief](challenges/001-the-broken-handoff/README.md) / [ZIP](downloads/VultureLab_001_The_Broken_Handoff.zip?raw=true) |
+| 002 - The Quiet Upload | 2 | Network forensics and timeline reconstruction | 30-50 minutes | [Brief](challenges/002-the-quiet-upload/README.md) / [ZIP](downloads/VultureLab_002_The_Quiet_Upload.zip?raw=true) |
 
-One case is available. New cases will be added as they are built and tested.
+Two cases are available. New cases will be added as they are built and tested.
 All supplied systems, accounts, records, and evidence are fictional training material.
 
 ## How to practice

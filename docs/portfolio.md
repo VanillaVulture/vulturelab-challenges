@@ -3,7 +3,7 @@
 ## Project description
 
 VultureLab Challenges is an AI-assisted cybersecurity practice repository maintained
-by Jayden Brady. It currently contains one offline case with synthetic evidence,
+by Jayden Brady. It currently contains two offline cases with synthetic evidence,
 progressive hints, an evidence-preservation workflow, and Python maintenance tools.
 
 The repository demonstrates a documented learning process, reproducible packaging,
