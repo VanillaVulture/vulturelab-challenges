@@ -1,0 +1,33 @@
+VULTURELAB / CASE VL-001
+THE BROKEN HANDOFF
+
+Ticket opened: 2026-12-11 23:42:00 UTC
+Acquisition completed: 2026-12-11 23:46:00 UTC
+
+REPORT FROM THE NEXT SHIFT
+"There is a handoff.jpg in the outbox. The photo viewer says it cannot open it.
+We need the closing inventory before we can finish the next shift's paperwork."
+
+ACQUIRED FILE
+Evidence item: evidence/handoff.jpg
+Acquired from host: VL-BENCH-03
+Original path: D:\DeskDrop\outbox\handoff.jpg
+Tracking ID: OBJ-7F2C
+Acquisition copied the file's bytes without converting or repairing them.
+
+ACQUIRED LOG
+Evidence item: evidence/endpoint_events.csv
+This is a simplified export from three service-desk endpoints over the same shift.
+Events are sorted by timestamp. All timestamps are UTC. Blank fields mean that a
+field was not applicable. Each host has its own local D: drive.
+
+The object_id field is a collector-assigned tracking ID. It stays with a file
+through a rename or move on the same host. Separate files may share a basename.
+SUCCESS means an operation completed; DENIED means it did not complete.
+The account field records the account used for the action; it is not independent
+proof that a particular person was at the keyboard.
+
+SCOPE
+All evidence needed to solve this case is supplied. There is no missing password,
+external service, executable payload, or additional evidence to download.
+The pack's filenames and outer ZIP timestamps are packaging details, not clues.

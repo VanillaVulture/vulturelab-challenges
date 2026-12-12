@@ -1,0 +1,26 @@
+{
+  "id": "001",
+  "title": "The Broken Handoff",
+  "version": "1.0.0",
+  "level": 1,
+  "estimated_minutes": [
+    20,
+    40
+  ],
+  "focus": [
+    "File forensics",
+    "Event-log analysis"
+  ],
+  "archive_name": "VultureLab_001_The_Broken_Handoff.zip",
+  "archive_root": "VultureLab_001",
+  "evidence": [
+    {
+      "path": "evidence/endpoint_events.csv",
+      "sha256": "17e5a067400a272b6487ff815c4063b4bf9c7a998d316620e2720c0f1afc29ac"
+    },
+    {
+      "path": "evidence/handoff.jpg",
+      "sha256": "57a5bbb79e8b3ee52e57f04098be025c5e96e21d9278e824d5dc2ebf8b005be8"
+    }
+  ]
+}

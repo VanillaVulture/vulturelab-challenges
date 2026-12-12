@@ -1,0 +1,29 @@
+name: Verify challenge packs
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - name: Verify original evidence
+        run: python tools/verify_evidence.py
+      - name: Verify packaged downloads
+        run: python tools/build_packs.py --check
+      - name: Run regression tests
+        run: python -m unittest discover -s tests -v
